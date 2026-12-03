@@ -1,0 +1,1 @@
+ALTER TABLE "categories" ADD COLUMN "pinned" boolean DEFAULT true NOT NULL;

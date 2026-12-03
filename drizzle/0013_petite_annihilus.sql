@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "baseline_pay_minor" integer;

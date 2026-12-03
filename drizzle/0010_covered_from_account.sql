@@ -1,0 +1,3 @@
+ALTER TABLE "transactions" ADD COLUMN "covered_from_account_id" uuid;--> statement-breakpoint
+ALTER TABLE "transactions" ADD COLUMN "cover_transfer_id" uuid;--> statement-breakpoint
+ALTER TABLE "transactions" ADD CONSTRAINT "transactions_covered_from_account_id_financial_accounts_id_fk" FOREIGN KEY ("covered_from_account_id") REFERENCES "public"."financial_accounts"("id") ON DELETE restrict ON UPDATE no action;

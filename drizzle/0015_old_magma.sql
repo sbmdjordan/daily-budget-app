@@ -1,0 +1,1 @@
+ALTER TABLE "financial_accounts" ADD COLUMN "monzo_pot_id" text;
